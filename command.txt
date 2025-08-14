@@ -1,0 +1,8 @@
+# 从头开始训练
+python train.py --epochs 100
+
+# 从指定检查点恢复训练
+python train.py --load checkpoints/checkpoint_epoch_50_left_eye_rec_focal.pth --epochs 100
+
+# 程序会自动查找最新检查点并恢复（如果存在）
+python train.py --epochs 100
